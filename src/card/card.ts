@@ -1,4 +1,4 @@
-import { Component, computed, contentChildren, Directive } from '@angular/core';
+import { Component, computed, contentChildren, Directive, ChangeDetectionStrategy } from '@angular/core';
 
 @Directive({
   selector: '[card-icon]',
@@ -9,6 +9,7 @@ export class CardIcon {}
   selector: 'app-card',
   imports: [],
   templateUrl: './card.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './card.scss',
 })
 export class Card {

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { Card } from '../card/card';
 import { NgOptimizedImage } from '@angular/common';
 
@@ -6,6 +6,7 @@ import { NgOptimizedImage } from '@angular/common';
   selector: 'app-league-project',
   imports: [Card, NgOptimizedImage],
   templateUrl: './league-project.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './league-project.scss',
 })
 export class LeagueProject {}
