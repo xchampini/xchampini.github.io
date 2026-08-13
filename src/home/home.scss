@@ -1,14 +1,20 @@
 .home-content {
-  max-width: 850px;
+  max-width: 1000px;
   display: flex;
   flex-direction: row;
+  gap: 0 50px;
+}
+
+.profile-icon {
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
 }
 
 .card-wrapper {
   display: flex;
   justify-content: center;
   flex-direction: column;
-  gap: 60px 20px;
+  gap: 20px 20px;
   align-items: center;
   height: 100%;
 }
