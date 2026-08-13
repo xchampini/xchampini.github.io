@@ -1,5 +1,7 @@
 <div class="card">
-  <div class="test">Profile</div>
+  <div class="card-tag">
+    <ng-content select="[card-tag]"></ng-content>
+  </div>
   <div class="header">
     @if (hasIcons()) {
       <div class="icons">

@@ -1,13 +1,18 @@
 :root {
+  // font
   --font-family: 'Noto Sans', sans-serif;
+  --font-small: 0.875rem;
+  --font-medium: 1rem;
+  --font-large: 1.2rem;
 
+  // colors
   --background-color: #24273a;
-  --font-color: #fff;
-  --border-color: #fff;
+  --font-color: #edf2f4;
+  --border-color: #8d99ae85;
   --font-color-secondary: #aaa;
-  --link-color: #ffff00;
-  --link-active-color: #ff0000;
-  --link-hover-color: #ffff7f;
+  --link-color: #ecc30b;
+  --link-active-color: #d90429;
+  --link-hover-color: #d90429;
 }
 
 html,

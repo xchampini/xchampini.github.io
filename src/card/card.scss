@@ -2,25 +2,35 @@
   display: block;
 }
 
+$card-background-color: #202334;
+$card-tag-background-color: #202334;
+
 .card {
   position: relative;
-  padding: 20px;
+  padding: 15px 20px;
   border: 1px solid var(--border-color);
-  background-color: var(--background-color);
+  background-color: $card-background-color;
+  border-radius: 7px;
+  font-size: var(--font-small);
 
-  font-size: 18px;
+  &:has(.card-tag:not(:empty)) {
+    border-radius: 0 7px 7px 7px;
+  }
 
-  .test {
-    background-color: var(--background-color);
+  .card-tag:not(:empty) {
+    font-size: var(--font-small);
+    background-color: $card-tag-background-color;
+    border-radius: 7px 7px 0 0;
     position: absolute;
     bottom: 100%;
     border: 1px solid var(--border-color);
     border-bottom-width: 0;
-    padding: 0 6px;
+    padding: 3px 14px 3px 12px;
+    font-style: italic;
     left: -1px;
   }
 
-  .header {
+  .header:not(:empty) {
     display: flex;
     align-items: center;
     gap: 0 20px;
@@ -41,8 +51,8 @@
     }
   }
 
-  .sub-headers {
-    font-size: 16px;
+  .sub-headers:not(:empty) {
+    font-size: var(--font-medium);
     color: var(--font-color-secondary);
     display: flex;
     flex-direction: column;
@@ -50,7 +60,7 @@
     margin-top: 8px;
   }
 
-  .card-body {
+  &:not(:has(.headers:empty)) .card-body {
     margin-top: 16px;
   }
 }
