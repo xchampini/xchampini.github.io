@@ -30,6 +30,8 @@ app-card {
   margin-top: 16px;
 
   a {
+    transition: color 0.05s ease-in-out;
+
     &::before {
       content: '[ ';
     }
@@ -42,11 +44,12 @@ app-card {
 
 .tools-container {
   display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-
-  img {
-    border-radius: 5px;
+  flex-direction: column;
+  gap: 10px 0;
+  & > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
   }
 }
 

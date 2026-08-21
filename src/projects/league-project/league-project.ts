@@ -1,5 +1,5 @@
 import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { Card } from '../card/card';
+import { Card } from '../../card/card';
 import { NgOptimizedImage } from '@angular/common';
 
 @Component({
