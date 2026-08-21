@@ -14,7 +14,7 @@
   display: flex;
   justify-content: center;
   flex-direction: column;
-  gap: 20px 20px;
+  gap: 41px 20px;
   align-items: center;
   height: 100%;
 }
@@ -47,5 +47,16 @@ app-card {
 
   img {
     border-radius: 5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-content {
+    flex-direction: column;
+  }
+
+  .card-wrapper:not(:first-of-type) {
+    // TODO: should use a variable for this value, as its the required padding + the height of the card tag
+    margin-top: 41px;
   }
 }
