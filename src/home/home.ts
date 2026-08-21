@@ -3,9 +3,10 @@ import { RouterLink } from '@angular/router';
 import { Card } from '../card/card';
 import { appIcons } from '../common/ui/icons/icons';
 import { Tag } from '../common/ui/tag/tag';
+import { Projects } from '../projects/projects';
 @Component({
   selector: 'app-home',
-  imports: [Card, RouterLink, Tag],
+  imports: [Card, RouterLink, Tag, Projects],
   templateUrl: './home.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './home.scss',

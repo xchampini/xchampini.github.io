@@ -10,9 +10,9 @@
   --font-color: #edf2f4;
   --border-color: #8d99ae85;
   --font-color-secondary: #aaa;
-  --link-color: #ecc30b;
-  --link-active-color: #d90429;
-  --link-hover-color: #d90429;
+  --link-color: #a78bfa;
+  --link-active-color: #c4b5fd;
+  --link-hover-color: #c4b5fd;
 }
 
 html,
@@ -63,4 +63,9 @@ a,
 button,
 [role='button'] {
   cursor: url('/cursors/pointer.png'), pointer;
+}
+
+.header {
+  font-size: var(--font-large);
+  color: #8d99ae;
 }

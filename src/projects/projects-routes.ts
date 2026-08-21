@@ -1,7 +1,7 @@
 import { Routes } from '@angular/router';
 
 export const projectsRoutes: Routes = [
-  { path: '', loadComponent: () => import('./projects').then((m) => m.Projects) },
+  { path: '', redirectTo: '/', pathMatch: 'full' },
   {
     path: 'league-of-legends-calendar',
     loadComponent: () => import('./league-project/league-project').then((m) => m.LeagueProject),

@@ -11,6 +11,7 @@
   <div class="card-wrapper">
     <app-card>
       <div card-tag>Profile</div>
+
       <!-- <img card-icon src="https://github.com/xchampini.png" alt="Champini" width="50" height="50" />
 
     <div card-header>Champini</div>
@@ -28,28 +29,35 @@
         expertise in software development.
       </div>
 
-      <div class="links">
+      <!-- <div class="links">
         <a [routerLink]="'/projects'">Projects</a>
         <a href="https://github.com/xchampini" target="_blank">Github</a>
-      </div>
+      </div> -->
     </app-card>
 
     <app-card>
       <div card-tag>Tools and Technologies</div>
       <div card-body>
         <div class="tools-container">
-          Languages
+          <span class="header">Languages</span>
           <div>
             <app-tag [icon]="icons.typescript" [text]="'TypeScript'" />
             <app-tag [icon]="icons.javascript" [text]="'JavaScript'" />
           </div>
-          Frameworks
+          <span class="header">Frameworks</span>
           <div>
             <app-tag [icon]="icons.angular" [text]="'Angular'" />
             <app-tag [icon]="icons.react" [text]="'React'" />
             <app-tag [icon]="icons.svelte" [text]="'Svelte'" />
           </div>
         </div>
+      </div>
+    </app-card>
+
+    <app-card>
+      <div card-tag>Projects</div>
+      <div card-body>
+        <app-projects></app-projects>
       </div>
     </app-card>
   </div>
