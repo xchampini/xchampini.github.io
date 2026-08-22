@@ -1,12 +1,11 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { SmallCard } from '../common/ui/small-card/small-card';
 import { Card } from '../common/ui/card/card';
 import { CardTypes } from '../common/ui/card/card-enum';
 
 @Component({
   selector: 'app-projects',
-  imports: [RouterLink, SmallCard, Card],
+  imports: [RouterLink, Card],
   templateUrl: './projects.html',
   changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './projects.scss',
