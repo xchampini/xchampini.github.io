@@ -1,8 +1,31 @@
-.content {
+@use '../styles/variables' as variables;
+
+.home-content {
+  max-width: 1000px;
+  display: flex;
+  flex-direction: row;
+  gap: 0 50px;
+}
+
+.profile-icon {
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  transform: scale(1);
+  box-shadow: 0px 0px 0px #ffffff30;
+  transition:
+    transform 0.1s ease-in-out,
+    box-shadow 0.1s ease-in-out;
+  &:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 30px #ffffff30;
+  }
+}
+
+.card-wrapper {
   display: flex;
   justify-content: center;
   flex-direction: column;
-  gap: 60px 20px;
+  gap: 41px 20px;
   align-items: center;
   height: 100%;
 }
@@ -15,9 +38,11 @@ app-card {
 .links {
   display: flex;
   gap: 5px 10px;
-  margin-top: 20px;
+  margin-top: 16px;
 
   a {
+    transition: color 0.05s ease-in-out;
+
     &::before {
       content: '[ ';
     }
@@ -30,10 +55,37 @@ app-card {
 
 .tools-container {
   display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+  flex-direction: column;
+  gap: 10px 0;
+  & > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+}
 
-  img {
-    border-radius: 5px;
+.tag-icon {
+  padding-right: 2px;
+}
+
+.socials-wrapper {
+  display: inline-flex;
+  gap: 7px;
+
+  & > a > button {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (max-width: variables.$breakpoint-mobile) {
+  .home-content {
+    flex-direction: column;
+  }
+
+  .card-wrapper:not(:first-of-type) {
+    // TODO: should use a variable for this value, as its the required padding + the height of the card tag
+    margin-top: 41px;
   }
 }

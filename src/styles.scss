@@ -1,13 +1,34 @@
-:root {
-  --font-family: 'DotGothic16', sans-serif;
+@use '@angular/material' as mat;
 
-  --background-color: #000;
-  --font-color: #fff;
-  --border-color: #fff;
+:root {
+  // font
+  --font-family: 'Noto Sans', sans-serif;
+  --font-small: 0.875rem;
+  --font-medium: 1rem;
+  --font-large: 1.2rem;
+
+  // colors
+  --background-color: #24273a;
+  --surface-color: #202334;
+  --lighter-surface-color: #333854;
+  --accent-color: #a78bfa;
+  --dark-accent-color: #2e00b3;
+  --lighter-accent-color: #c4b5fd;
+  --font-color: #edf2f4;
+  --border-color: #8d99ae85;
   --font-color-secondary: #aaa;
-  --link-color: #ffff00;
-  --link-active-color: #ff0000;
-  --link-hover-color: #ffff7f;
+  --link-color: var(--accent-color);
+  --link-active-color: var(--lighter-accent-color);
+  --link-hover-color: var(--lighter-accent-color);
+
+  // tooltip
+  @include mat.tooltip-overrides(
+    (
+      container-color: #10111a,
+      container-shape: 7px,
+      supporting-text-color: #edf2f4,
+    )
+  );
 }
 
 html,
@@ -19,8 +40,19 @@ body {
   cursor: url('/cursors/cursor.png'), auto;
 }
 
+b {
+  color: var(--accent-color);
+}
+
+body {
+  padding-top: env(safe-area-inset-top);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+}
+
 a {
-  text-decoration: none;
+  text-decoration: underline;
   color: var(--link-color);
 
   &:hover {
@@ -51,4 +83,22 @@ a,
 button,
 [role='button'] {
   cursor: url('/cursors/pointer.png'), pointer;
+}
+
+.header {
+  font-size: var(--font-large);
+  color: #8d99ae;
+}
+
+button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  transition: background-color 0.1s ease-in-out;
+
+  &:hover {
+    background-color: var(--dark-accent-color);
+  }
 }

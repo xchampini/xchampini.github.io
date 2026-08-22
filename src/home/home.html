@@ -1,40 +1,90 @@
-<div class="content">
-  <app-card>
-    <img card-icon src="https://github.com/xchampini.png" alt="Champini" width="50" height="50" />
+<div class="home-content">
+  <div class="card-wrapper">
+    <img
+      class="profile-icon"
+      src="https://github.com/xchampini.png"
+      alt="Champini"
+      width="150"
+      height="150"
+      loading="eager"
+      fetchpriority="high"
+      matTooltip="That's me!"
+      matTooltipPosition="above"
+    />
 
-    <div card-header>Champini</div>
-
-    <div card-subheader>* Software Developer</div>
-    <div card-subheader>* Angular | React | Svelte | TypeScript</div>
-
-    <div card-body>
-      Hi! I'm an Australian software developer with a passion for technology and making web
-      applications. I like coding things, building reusable component libraries and create
-      applications that are easy to use, stylish and maintainable. Creating polished user
-      experiences is something I'm very enthusiastic about. My experience includes developing
-      Angular applications, integrating frontend systems with REST APIs and collaborating with teams
-      to deliver high-quality software. I'm always looking to enhance my skills and expertise in
-      software development.
-    </div>
-
-    <div class="links">
-      <a [routerLink]="'/projects'">Projects</a>
-      <a href="https://github.com/xchampini" target="_blank">Github</a>
-    </div>
-  </app-card>
-
-  <app-card>
-    <div card-header>Tools and Technologies</div>
-    <div card-body>
-      <div class="tools-container">
-        <div><img src="/logos/angular.svg" width="50" height="50" /></div>
-        <div><img src="/logos/typescript.svg" width="50" height="50" /></div>
-        <div><img src="/logos/javascript.svg" width="50" height="50" /></div>
-        <div><img src="/logos/jasmine.svg" width="50" height="50" /></div>
-        <div><img src="/logos/react.svg" width="50" height="50" /></div>
-        <div><img src="/logos/svelte.svg" width="50" height="50" /></div>
-        <div><img src="/logos/csharp.svg" width="50" height="50" /></div>
+    <app-card>
+      <div card-tag>
+        <fa-icon class="tag-icon" [icon]="icons.faceSmileBeam" size="sm"></fa-icon>
+        Socials
       </div>
-    </div>
-  </app-card>
+      <div card-body>
+        <div class="socials-wrapper">
+          <a href="https://github.com/xchampini" target="_blank" rel="noopener noreferrer">
+            <button>
+              <fa-icon class="tag-icon" [icon]="icons.github" size="lg"></fa-icon>GitHub
+            </button>
+          </a>
+          <a
+            href="mailto:hello@champini.net"
+            matTooltip="hello@champini.net"
+            matTooltipPosition="above"
+          >
+            <button>
+              <fa-icon class="tag-icon" [icon]="icons.envelope" size="lg"></fa-icon>Email
+            </button>
+          </a>
+        </div>
+      </div>
+    </app-card>
+  </div>
+  <div class="card-wrapper">
+    <app-card>
+      <div card-tag>
+        <fa-icon class="tag-icon" [icon]="icons.user" size="sm"></fa-icon>
+        Profile
+      </div>
+
+      <div card-body>
+        Hi! I'm <b>Champini</b>, an Australian software developer with a passion for technology and
+        making web applications. I like coding things, building reusable component libraries and
+        create applications that are easy to use, stylish and maintainable. Creating polished user
+        experiences is something I'm very enthusiastic about. My experience includes developing
+        Angular applications, integrating frontend systems with REST APIs and collaborating with
+        teams to deliver high-quality software. I'm always looking to enhance my skills and
+        expertise in software development.
+      </div>
+    </app-card>
+
+    <app-card>
+      <div card-tag>
+        <fa-icon class="tag-icon" [icon]="icons.gears" size="sm"></fa-icon>
+        Tools and Technologies
+      </div>
+      <div card-body>
+        <div class="tools-container">
+          <span class="header">Languages</span>
+          <div>
+            <app-tag [icon]="icons.typescript" [text]="'TypeScript'" />
+            <app-tag [icon]="icons.javascript" [text]="'JavaScript'" />
+          </div>
+          <span class="header">Frameworks</span>
+          <div>
+            <app-tag [icon]="icons.angular" [text]="'Angular'" />
+            <app-tag [icon]="icons.react" [text]="'React'" />
+            <app-tag [icon]="icons.svelte" [text]="'Svelte'" />
+          </div>
+        </div>
+      </div>
+    </app-card>
+
+    <app-card>
+      <div card-tag>
+        <fa-icon class="tag-icon" [icon]="icons.folderTree" size="sm"></fa-icon>
+        Projects
+      </div>
+      <div card-body>
+        <app-projects></app-projects>
+      </div>
+    </app-card>
+  </div>
 </div>

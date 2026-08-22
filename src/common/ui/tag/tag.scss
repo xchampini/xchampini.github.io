@@ -1,0 +1,13 @@
+.tag-container {
+  display: inline-flex;
+  gap: 5px;
+  padding: 6px;
+  border-radius: 5px;
+  background-color: var(--lighter-surface-color);
+  border: 1px solid var(--border-color);
+  font-size: var(--font-small);
+
+  &.has-icon {
+    padding: 6px 8px 6px 6px;
+  }
+}

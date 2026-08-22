@@ -1,0 +1,70 @@
+:host {
+  display: block;
+}
+
+.card {
+  position: relative;
+  padding: 15px 20px;
+  border-radius: 7px;
+  font-size: var(--font-small);
+  box-shadow: 0px 0px 10px #00000050;
+
+  &.primary {
+    border: 1px solid var(--border-color);
+    background-color: var(--surface-color);
+  }
+
+  &.secondary {
+    border: 1px solid var(--border-color);
+    background-color: var(--lighter-surface-color);
+  }
+
+  &:has(.card-tag:not(:empty)) {
+    border-radius: 0 7px 7px 7px;
+  }
+
+  .card-tag:not(:empty) {
+    font-size: var(--font-small);
+    background-color: var(--dark-accent-color);
+    border-radius: 7px 7px 0 0;
+    position: absolute;
+    bottom: 100%;
+    border: 1px solid var(--border-color);
+    border-bottom-width: 0;
+    padding: 3px 14px 3px 12px;
+    font-style: italic;
+    left: -1px;
+  }
+
+  .header:not(:empty) {
+    display: flex;
+    align-items: center;
+    gap: 0 20px;
+    flex-wrap: wrap;
+
+    .icons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .headers {
+      font-size: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+    }
+  }
+
+  .sub-headers:not(:empty) {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 8px;
+  }
+
+  &:not(:has(.headers:empty)) .card-body {
+    margin-top: 16px;
+  }
+}
