@@ -73,3 +73,16 @@ button,
   font-size: var(--font-large);
   color: #8d99ae;
 }
+
+button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  background-color: var(--surface-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  transition: background-color 0.1s ease-in;
+
+  &:hover {
+    background-color: var(--dark-accent-color);
+  }
+}

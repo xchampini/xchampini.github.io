@@ -1,3 +1,5 @@
+@use '../styles/variables' as variables;
+
 .home-content {
   max-width: 1000px;
   display: flex;
@@ -66,7 +68,7 @@ app-card {
   padding-right: 2px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: variables.$breakpoint-mobile) {
   .home-content {
     flex-direction: column;
   }

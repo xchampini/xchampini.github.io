@@ -1,3 +1,9 @@
 <div class="app-wrapper">
+  @if (!!parentUrl()) {
+    <button class="go-back-button" (click)="goBack()">
+      <fa-icon [icon]="icons.leftArrow" size="sm"></fa-icon>
+      Go Back
+    </button>
+  }
   <router-outlet></router-outlet>
 </div>

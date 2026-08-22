@@ -1,6 +1,17 @@
+@use '../styles/variables' as variables;
+
 .cards-wrapper {
   gap: 10px 7px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+}
+
+@media (max-width: variables.$breakpoint-mobile) {
+  .cards-wrapper {
+    & > a {
+      width: 100%;
+      text-align: center;
+    }
+  }
 }

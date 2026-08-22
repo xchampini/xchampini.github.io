@@ -1,5 +1,13 @@
+$horizontal-margin-offset: 30px;
+
 .app-wrapper {
-  margin: 50px 30px;
+  margin: 50px $horizontal-margin-offset;
   display: flex;
   justify-content: center;
+}
+
+.go-back-button {
+  position: absolute;
+  top: 10px;
+  left: $horizontal-margin-offset;
 }
