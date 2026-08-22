@@ -96,7 +96,7 @@ button {
   background-color: var(--surface-color);
   color: var(--text-color);
   border: 1px solid var(--border-color);
-  transition: background-color 0.1s ease-in;
+  transition: background-color 0.1s ease-in-out;
 
   &:hover {
     background-color: var(--dark-accent-color);
