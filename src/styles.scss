@@ -7,12 +7,16 @@
 
   // colors
   --background-color: #24273a;
+  --surface-color: #202334;
+  --lighter-surface-color: #333854;
+  --accent-color: #c4b5fd;
+  --dark-accent-color: #2e00b3;
   --font-color: #edf2f4;
   --border-color: #8d99ae85;
   --font-color-secondary: #aaa;
   --link-color: #a78bfa;
-  --link-active-color: #c4b5fd;
-  --link-hover-color: #c4b5fd;
+  --link-active-color: var(--accent-color);
+  --link-hover-color: var(--accent-color);
 }
 
 html,

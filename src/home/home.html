@@ -6,11 +6,16 @@
       alt="Champini"
       width="150"
       height="150"
+      loading="eager"
+      fetchpriority="high"
     />
   </div>
   <div class="card-wrapper">
     <app-card>
-      <div card-tag>Profile</div>
+      <div card-tag>
+        <fa-icon class="tag-icon" [icon]="icons.user" size="sm"></fa-icon>
+        Profile
+      </div>
 
       <!-- <img card-icon src="https://github.com/xchampini.png" alt="Champini" width="50" height="50" />
 
@@ -36,7 +41,10 @@
     </app-card>
 
     <app-card>
-      <div card-tag>Tools and Technologies</div>
+      <div card-tag>
+        <fa-icon class="tag-icon" [icon]="icons.gears" size="sm"></fa-icon>
+        Tools and Technologies
+      </div>
       <div card-body>
         <div class="tools-container">
           <span class="header">Languages</span>
@@ -55,7 +63,10 @@
     </app-card>
 
     <app-card>
-      <div card-tag>Projects</div>
+      <div card-tag>
+        <fa-icon class="tag-icon" [icon]="icons.folderTree" size="sm"></fa-icon>
+        Projects
+      </div>
       <div card-body>
         <app-projects></app-projects>
       </div>

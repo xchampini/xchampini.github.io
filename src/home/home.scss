@@ -12,7 +12,7 @@
   box-shadow: 0px 0px 0px #ffffff30;
   transition:
     transform 0.1s ease-in-out,
-    box-shadow 0.2s ease-in-out;
+    box-shadow 0.1s ease-in-out;
   &:hover {
     transform: scale(1.05);
     box-shadow: 0px 0px 30px #ffffff30;
@@ -60,6 +60,10 @@ app-card {
     flex-wrap: wrap;
     gap: 7px;
   }
+}
+
+.tag-icon {
+  padding-right: 2px;
 }
 
 @media (max-width: 768px) {

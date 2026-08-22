@@ -5,6 +5,7 @@ import {
   faSvelte,
   faSquareJs,
 } from '@fortawesome/free-brands-svg-icons';
+import { faFolderTree, faGears, faUser } from '@fortawesome/free-solid-svg-icons';
 
 export const appIcons = {
   angular: faAngular,
@@ -12,4 +13,7 @@ export const appIcons = {
   javascript: faSquareJs,
   react: faReact,
   svelte: faSvelte,
+  user: faUser,
+  gears: faGears,
+  folderTree: faFolderTree,
 };
