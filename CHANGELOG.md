@@ -2,6 +2,12 @@
 
 Any notable changes to this site will be documented here
 
+## [1.1.1]
+
+### Added
+
+- Route animations
+
 ## [1.1.0]
 
 ### Added

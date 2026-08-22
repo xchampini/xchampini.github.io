@@ -11,3 +11,7 @@ $horizontal-margin-offset: 30px;
   top: 10px;
   left: $horizontal-margin-offset;
 }
+
+.page-content {
+  view-transition-name: page-content;
+}
