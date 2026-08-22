@@ -1,3 +1,5 @@
+@use '@angular/material' as mat;
+
 :root {
   // font
   --font-family: 'Noto Sans', sans-serif;
@@ -9,14 +11,24 @@
   --background-color: #24273a;
   --surface-color: #202334;
   --lighter-surface-color: #333854;
-  --accent-color: #c4b5fd;
+  --accent-color: #a78bfa;
   --dark-accent-color: #2e00b3;
+  --lighter-accent-color: #c4b5fd;
   --font-color: #edf2f4;
   --border-color: #8d99ae85;
   --font-color-secondary: #aaa;
-  --link-color: #a78bfa;
-  --link-active-color: var(--accent-color);
-  --link-hover-color: var(--accent-color);
+  --link-color: var(--accent-color);
+  --link-active-color: var(--lighter-accent-color);
+  --link-hover-color: var(--lighter-accent-color);
+
+  // tooltip
+  @include mat.tooltip-overrides(
+    (
+      container-color: #10111a,
+      container-shape: 7px,
+      supporting-text-color: #edf2f4,
+    )
+  );
 }
 
 html,
@@ -28,6 +40,10 @@ body {
   cursor: url('/cursors/cursor.png'), auto;
 }
 
+b {
+  color: var(--accent-color);
+}
+
 body {
   padding-top: env(safe-area-inset-top);
   padding-right: env(safe-area-inset-right);
@@ -36,7 +52,7 @@ body {
 }
 
 a {
-  text-decoration: none;
+  text-decoration: underline;
   color: var(--link-color);
 
   &:hover {

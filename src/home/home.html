@@ -8,7 +8,34 @@
       height="150"
       loading="eager"
       fetchpriority="high"
+      matTooltip="That's me!"
+      matTooltipPosition="above"
     />
+
+    <app-card>
+      <div card-tag>
+        <fa-icon class="tag-icon" [icon]="icons.faceSmileBeam" size="sm"></fa-icon>
+        Socials
+      </div>
+      <div card-body>
+        <div class="socials-wrapper">
+          <a href="https://github.com/xchampini" target="_blank" rel="noopener noreferrer">
+            <button>
+              <fa-icon class="tag-icon" [icon]="icons.github" size="lg"></fa-icon>GitHub
+            </button>
+          </a>
+          <a
+            href="mailto:hello@champini.net"
+            matTooltip="hello@champini.net"
+            matTooltipPosition="above"
+          >
+            <button>
+              <fa-icon class="tag-icon" [icon]="icons.envelope" size="lg"></fa-icon>Email
+            </button>
+          </a>
+        </div>
+      </div>
+    </app-card>
   </div>
   <div class="card-wrapper">
     <app-card>
@@ -17,27 +44,15 @@
         Profile
       </div>
 
-      <!-- <img card-icon src="https://github.com/xchampini.png" alt="Champini" width="50" height="50" />
-
-    <div card-header>Champini</div>
-
-    <div card-subheader>* Software Developer</div>
-    <div card-subheader>* Angular | React | Svelte | TypeScript</div> -->
-
       <div card-body>
-        Hi! I'm an Australian software developer with a passion for technology and making web
-        applications. I like coding things, building reusable component libraries and create
-        applications that are easy to use, stylish and maintainable. Creating polished user
+        Hi! I'm <b>Champini</b>, an Australian software developer with a passion for technology and
+        making web applications. I like coding things, building reusable component libraries and
+        create applications that are easy to use, stylish and maintainable. Creating polished user
         experiences is something I'm very enthusiastic about. My experience includes developing
         Angular applications, integrating frontend systems with REST APIs and collaborating with
         teams to deliver high-quality software. I'm always looking to enhance my skills and
         expertise in software development.
       </div>
-
-      <!-- <div class="links">
-        <a [routerLink]="'/projects'">Projects</a>
-        <a href="https://github.com/xchampini" target="_blank">Github</a>
-      </div> -->
     </app-card>
 
     <app-card>
