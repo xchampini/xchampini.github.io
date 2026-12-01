@@ -1,4 +1,4 @@
-name: Deploy Angular to GitHub Pages
+name: Deploy Astro to GitHub Pages
 
 on:
   push:
@@ -23,16 +23,16 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
 
       - run: npm ci
-      - run: npm run build -- --base-href /
-      - run: cp ./dist/champini-git-site/browser/index.html ./dist/champini-git-site/browser/404.html
+      - run: npm run check
+      - run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist/champini-git-site/browser
+          path: ./dist
 
   deploy:
     environment:

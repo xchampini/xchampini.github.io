@@ -1,0 +1,13 @@
+---
+import Card from './Card.astro';
+import { projects } from './projects';
+import './project-list.scss';
+---
+
+<div class="cards-wrapper">
+  {projects.map(({ slug, title }) => (
+    <a href={`/projects/${slug}`}>
+      <Card variant="secondary">{title}</Card>
+    </a>
+  ))}
+</div>

@@ -1,0 +1,17 @@
+---
+import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
+import Icon from './Icon.astro';
+import './tag.scss';
+
+interface Props {
+  text: string;
+  icon?: IconDefinition;
+}
+
+const { text, icon } = Astro.props;
+---
+
+<div class:list={['tag-container', { 'has-icon': icon }]}>
+  {icon && <Icon icon={icon} size="lg" />}
+  <span>{text}</span>
+</div>

@@ -1,0 +1,20 @@
+---
+import './card.scss';
+
+interface Props {
+  variant?: 'primary' | 'secondary';
+}
+
+const { variant = 'primary' } = Astro.props;
+---
+
+<div class:list={['card', variant]}>
+  {Astro.slots.has('tag') && <div class="card-tag"><slot name="tag" /></div>}
+  {Astro.slots.has('header') && (
+    <div class="header">
+      <div class="headers"><slot name="header" /></div>
+    </div>
+  )}
+  {Astro.slots.has('subheader') && <div class="sub-headers"><slot name="subheader" /></div>}
+  <div class="card-body"><slot /></div>
+</div>

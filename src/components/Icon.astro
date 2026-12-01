@@ -1,0 +1,25 @@
+---
+import type { IconDefinition } from '@fortawesome/free-solid-svg-icons';
+
+interface Props {
+  icon: IconDefinition;
+  size?: 'sm' | 'lg';
+  class?: string;
+}
+
+const { icon, size, class: className } = Astro.props;
+const [width, height, , , paths] = icon.icon;
+const scale = size === 'sm' ? '0.875em' : size === 'lg' ? '1.25em' : '1em';
+---
+
+<svg
+  class={className}
+  aria-hidden="true"
+  focusable="false"
+  viewBox={`0 0 ${width} ${height}`}
+  height={scale}
+  fill="currentColor"
+  style="vertical-align: -0.125em"
+>
+  {[paths].flat().map((path) => <path d={path} />)}
+</svg>
