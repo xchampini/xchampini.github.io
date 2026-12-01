@@ -6,14 +6,14 @@ import Tag from '../../components/Tag.astro';
 
 <SiteLayout title="This Portfolio | Champini" showBack>
   <Card>
-    <div slot="header">Personal Portfolio</div>
-    <div slot="subheader">
+    <Fragment slot="header">Personal Portfolio</Fragment>
+    <Fragment slot="subheader">
       <div class="tags-wrapper">
         <Tag text="TypeScript" />
         <Tag text="Astro" />
       </div>
       <div>The site you're on now!</div>
-    </div>
+    </Fragment>
     <div>My personal website, hosted on GitHub Pages</div>
   </Card>
 </SiteLayout>

@@ -9,15 +9,17 @@ import Tag from '../../components/Tag.astro';
 
 <SiteLayout title="League of Legends Matches Calendar View | Champini" showBack>
   <Card>
-    <div slot="header">League of Legends Matches Calendar View</div>
-    <div slot="subheader">
+    <Fragment slot="header">
+      League of Legends Matches Calendar View
+    </Fragment>
+    <Fragment slot="subheader">
       <div class="tags-wrapper">
         <Tag text="TypeScript" />
         <Tag text="Express" />
         <Tag text="RiotAPI" />
       </div>
       <div style="color: aqua">* Still Ongoing!</div>
-    </div>
+    </Fragment>
     <div class="card-content">
       <div>
         There are a lot of applications online that display league of legends match data, however I

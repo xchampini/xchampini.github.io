@@ -24,10 +24,10 @@ import Image from 'astro/components/Image.astro';
       />
 
       <Card>
-        <div slot="tag">
+        <Fragment slot="tag">
           <Icon class="tag-icon" icon={icons.faceSmileBeam} size="sm" />
           Socials
-        </div>
+        </Fragment>
           <div class="socials-wrapper">
             <a class="button" href="https://github.com/xchampini" target="_blank" rel="noopener noreferrer">
               <Icon icon={icons.github} size="lg" />
@@ -46,10 +46,10 @@ import Image from 'astro/components/Image.astro';
     </div>
     <div class="card-wrapper">
       <Card>
-        <div slot="tag">
+        <Fragment slot="tag">
           <Icon class="tag-icon" icon={icons.user} size="sm" />
           Profile
-        </div>
+        </Fragment>
 
         <div>
           Hi! I'm <b>Champini</b>, an Australian software developer with a passion for technology and
@@ -63,10 +63,10 @@ import Image from 'astro/components/Image.astro';
       </Card>
 
       <Card>
-        <div slot="tag">
+        <Fragment slot="tag">
           <Icon class="tag-icon" icon={icons.gears} size="sm" />
           Tools and Technologies
-        </div>
+        </Fragment>
         <div>
           <div class="tools-container">
             <span class="header">Languages</span>
@@ -85,10 +85,10 @@ import Image from 'astro/components/Image.astro';
       </Card>
 
       <Card>
-        <div slot="tag">
+        <Fragment slot="tag">
           <Icon class="tag-icon" icon={icons.folderTree} size="sm" />
           Projects
-        </div>
+        </Fragment>
         <div>
           <ProjectList />
         </div>
