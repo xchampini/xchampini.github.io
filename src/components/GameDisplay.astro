@@ -1,19 +1,12 @@
 ---
 import Image from 'astro/components/Image.astro';
 
-
 interface Props {
-    src:string;
-    alt: string;
+  src: string;
+  alt: string;
 }
 
-const props: Props = Astro.props;
+const { ...props }: Props = Astro.props;
 ---
-      
-      <Image
-        loading="lazy"
-        src={props.src}
-        alt={props.alt}
-        width="90"
-        height="135"
-      />
+
+<Image loading="eager" src={props.src} alt={props.alt} width="90" height="135" />
