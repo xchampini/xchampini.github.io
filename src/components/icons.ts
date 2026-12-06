@@ -14,6 +14,7 @@ import {
   faGears,
   faUser,
   faGamepad,
+  faCompass,
 } from '@fortawesome/free-solid-svg-icons';
 
 export const appIcons = {
@@ -30,4 +31,5 @@ export const appIcons = {
   github: faGithub,
   envelope: faEnvelope,
   gamepad: faGamepad,
+  compass: faCompass,
 };
