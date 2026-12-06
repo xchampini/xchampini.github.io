@@ -82,6 +82,12 @@
   }
 }
 
+.game-display {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 @media (max-width: variables.$breakpoint-mobile) {
   .home-content {
     flex-direction: column;
@@ -90,5 +96,10 @@
   .card-wrapper:not(:first-of-type) {
     // TODO: should use a variable for this value, as its the required padding + the height of the card tag
     margin-top: 41px;
+  }
+
+  .game-display {
+    gap: 10px 0px;
+    justify-content: space-around;
   }
 }
