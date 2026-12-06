@@ -2,9 +2,11 @@
 import SiteLayout from '../layouts/SiteLayout.astro';
 import Card from '../components/Card.astro';
 import Icon from '../components/Icon.astro';
+import MarkdownContent from '../components/MarkdownContent.astro';
 import ProjectList from '../components/ProjectList.astro';
 import Tag from '../components/Tag.astro';
 import { appIcons as icons } from '../components/icons';
+import * as profile from '../content/profile.md';
 import '../styles/home.scss';
 import Image from 'astro/components/Image.astro';
 ---
@@ -51,15 +53,7 @@ import Image from 'astro/components/Image.astro';
           Profile
         </Fragment>
 
-        <div>
-          Hi! I'm <b>Champini</b>, an Australian software developer with a passion for technology and
-          making web applications. I like coding things, building reusable component libraries and
-          create applications that are easy to use, stylish and maintainable. Creating polished user
-          experiences is something I'm very enthusiastic about. My experience includes developing
-          Angular applications, integrating frontend systems with REST APIs and collaborating with
-          teams to deliver high-quality software. I'm always looking to enhance my skills and
-          expertise in software development.
-        </div>
+        <MarkdownContent markdown={profile} />
       </Card>
 
       <Card>
