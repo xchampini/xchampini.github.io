@@ -13,6 +13,7 @@ import {
   faFolderTree,
   faGears,
   faUser,
+  faGamepad,
 } from '@fortawesome/free-solid-svg-icons';
 
 export const appIcons = {
@@ -28,4 +29,5 @@ export const appIcons = {
   faceSmileBeam: faFaceSmileBeam,
   github: faGithub,
   envelope: faEnvelope,
+  gamepad: faGamepad,
 };

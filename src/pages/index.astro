@@ -9,6 +9,7 @@ import { appIcons as icons } from '../components/icons';
 import * as profile from '../content/profile.md';
 import '../styles/home.scss';
 import Image from 'astro/components/Image.astro';
+import GameDisplay from '../components/GameDisplay.astro';
 ---
 
 <SiteLayout>
@@ -30,20 +31,21 @@ import Image from 'astro/components/Image.astro';
           <Icon class="tag-icon" icon={icons.faceSmileBeam} size="sm" />
           Socials
         </Fragment>
-          <div class="socials-wrapper">
-            <a class="button" href="https://github.com/xchampini" target="_blank" rel="noopener noreferrer">
-              <Icon icon={icons.github} size="lg" />
-              <span>GitHub</span>
-            </a>
-            <a
-              href="mailto:hello@champini.net"
-              class="button"
-              title="hello@champini.net"
-            >
-              <Icon icon={icons.envelope} size="lg" />
-              <span>Email</span>
-            </a>
-          </div>
+        <div class="socials-wrapper">
+          <a
+            class="button"
+            href="https://github.com/xchampini"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Icon icon={icons.github} size="lg" />
+            <span>GitHub</span>
+          </a>
+          <a href="mailto:hello@champini.net" class="button" title="hello@champini.net">
+            <Icon icon={icons.envelope} size="lg" />
+            <span>Email</span>
+          </a>
+        </div>
       </Card>
     </div>
     <div class="card-wrapper">
@@ -85,6 +87,90 @@ import Image from 'astro/components/Image.astro';
         </Fragment>
         <div>
           <ProjectList />
+        </div>
+      </Card>
+
+      <Card>
+        <Fragment slot="tag">
+          <Icon class="tag-icon" icon={icons.gamepad} size="sm" />
+          Favourite Video Games
+        </Fragment>
+
+        <div class="game-display">
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/bbc0c64fbf085cb6d6c0e128a9f0c58f.jpg"
+            alt="Danganronpa"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/110aec2c3a5cffbd010e206e2a2c9c9e.png"
+            alt="Gnosia"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/2c14479c0ad9747fae147e4358449109.png"
+            alt="Persona 4: Golden"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/bf491a7383bbaf3d8e9853273b1a9187.png"
+            alt="Resident Evil 4"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/eeda7b9882543ce81b18415f5e6b42e4.png"
+            alt="Devil May Cry 3"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/037ec0d8ed9c6272399eba470e57215d.png"
+            alt="Yume Nikki"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/01b19eb368ce3a7b9321c81d367bcbe9.png"
+            alt="Yakuza: Like A Dragon"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/03435e70b2d275b16191f12f3b41df2f.png"
+            alt="Yakuza 0"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/333c19476f51fb63c139fe27a5f31d05.png"
+            alt="Final Fantasy XVI"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/fb038c3ed829a992d6d4cc3ce6654290.png"
+            alt="Final Fantasy VII"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/e77f93582920dd4f7c42d5e8dfb5a07e.jpg"
+            alt="Street Fighter 6"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/f8e5ac40ab3714f3708c6c07173bb263.png"
+            alt="Tekken 8"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/b9308e657ab39f0059e6207c2fbf6aee.png"
+            alt="Guilty Gear Strive"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/a3505091f30bf5071c02e5fd531ccc4a.png"
+            alt="UNDERTALE"
+          />
+
+          <GameDisplay
+            src="https://cdn2.steamgriddb.com/grid/ac18f1143b828dcffa61d6441583859e.png"
+            alt="Umineko: When They Cry"
+          />
         </div>
       </Card>
     </div>
