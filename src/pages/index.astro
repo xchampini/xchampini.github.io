@@ -1,0 +1,92 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import Card from '../components/Card.astro';
+import Icon from '../components/Icon.astro';
+import MarkdownContent from '../components/MarkdownContent.astro';
+import ProjectList from '../components/ProjectList.astro';
+import Tag from '../components/Tag.astro';
+import { appIcons as icons } from '../components/icons';
+import * as profile from '../content/profile.md';
+import '../styles/home.scss';
+import Image from 'astro/components/Image.astro';
+---
+
+<SiteLayout>
+  <div class="home-content">
+    <div class="card-wrapper">
+      <Image
+        class="profile-icon"
+        src="https://github.com/xchampini.png"
+        alt="Champini"
+        width="150"
+        height="150"
+        loading="eager"
+        fetchpriority="high"
+        title="That's me!"
+      />
+
+      <Card>
+        <Fragment slot="tag">
+          <Icon class="tag-icon" icon={icons.faceSmileBeam} size="sm" />
+          Socials
+        </Fragment>
+          <div class="socials-wrapper">
+            <a class="button" href="https://github.com/xchampini" target="_blank" rel="noopener noreferrer">
+              <Icon icon={icons.github} size="lg" />
+              <span>GitHub</span>
+            </a>
+            <a
+              href="mailto:hello@champini.net"
+              class="button"
+              title="hello@champini.net"
+            >
+              <Icon icon={icons.envelope} size="lg" />
+              <span>Email</span>
+            </a>
+          </div>
+      </Card>
+    </div>
+    <div class="card-wrapper">
+      <Card>
+        <Fragment slot="tag">
+          <Icon class="tag-icon" icon={icons.user} size="sm" />
+          Profile
+        </Fragment>
+
+        <MarkdownContent markdown={profile} />
+      </Card>
+
+      <Card>
+        <Fragment slot="tag">
+          <Icon class="tag-icon" icon={icons.gears} size="sm" />
+          Tools and Technologies
+        </Fragment>
+        <div>
+          <div class="tools-container">
+            <span class="header">Languages</span>
+            <div>
+              <Tag icon={icons.typescript} text="TypeScript" />
+              <Tag icon={icons.javascript} text="JavaScript" />
+            </div>
+            <span class="header">Frameworks</span>
+            <div>
+              <Tag icon={icons.angular} text="Angular" />
+              <Tag icon={icons.react} text="React" />
+              <Tag icon={icons.svelte} text="Svelte" />
+            </div>
+          </div>
+        </div>
+      </Card>
+
+      <Card>
+        <Fragment slot="tag">
+          <Icon class="tag-icon" icon={icons.folderTree} size="sm" />
+          Projects
+        </Fragment>
+        <div>
+          <ProjectList />
+        </div>
+      </Card>
+    </div>
+  </div>
+</SiteLayout>

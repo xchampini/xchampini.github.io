@@ -1,0 +1,27 @@
+---
+import type { MarkdownInstance } from 'astro';
+
+interface Props {
+  markdown: Pick<MarkdownInstance<Record<string, unknown>>, 'Content'>;
+}
+
+const { Content } = Astro.props.markdown;
+---
+
+<div class="markdown-content">
+  <Content />
+</div>
+
+<style>
+  .markdown-content > :global(:first-child) {
+    margin-block-start: 0;
+  }
+
+  .markdown-content > :global(:last-child) {
+    margin-block-end: 0;
+  }
+
+  .markdown-content :global(strong) {
+    color: var(--accent-color);
+  }
+</style>

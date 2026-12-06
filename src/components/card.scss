@@ -1,0 +1,82 @@
+.card {
+  position: relative;
+  padding: 15px 20px;
+  border-radius: 7px;
+  font-size: var(--font-small);
+  box-shadow: 5px 5px 10px #00000050;
+  border: 1px solid var(--border-color);
+
+  --card-border-color: var(--border-color);
+  --card-background-color: var(--surface-color);
+  --card-secondary-background-color: rgb(
+    from var(--card-background-color) calc(r - 14) calc(g - 17) calc(b - 34)
+  );
+
+  background: repeating-linear-gradient(
+      var(--card-background-color),
+      var(--card-background-color) 2px,
+      var(--card-secondary-background-color) 2px,
+      var(--card-secondary-background-color)
+    )
+    0 0/100% 4px;
+
+  &.secondary {
+    --card-background-color: var(--lighter-surface-color);
+    border: 1px solid var(--border-color);
+  }
+
+  &:has(.card-tag) {
+    border-radius: 0 7px 7px 7px;
+  }
+
+  .card-tag {
+    --card-background-color: var(--dark-accent-color);
+    --card-secondary-background-color: rgb(
+      from var(--card-background-color) calc(r - 14) calc(g - 17) calc(b - 34)
+    );
+
+    background: repeating-linear-gradient(
+        var(--card-background-color),
+        var(--card-background-color) 2px,
+        var(--card-secondary-background-color) 2px,
+        var(--card-secondary-background-color)
+      )
+      0 0/100% 4px;
+
+    font-size: var(--font-small);
+    border-radius: 7px 7px 0 0;
+    position: absolute;
+    bottom: 100%;
+    border: 1px solid var(--border-color);
+    border-bottom-width: 0;
+    padding: 3px 14px 3px 12px;
+    font-style: italic;
+    left: -1px;
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 0 20px;
+    flex-wrap: wrap;
+
+    .headers {
+      font-size: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+    }
+  }
+
+  .sub-headers {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 8px;
+  }
+
+  &:has(.headers) .card-body {
+    margin-top: 16px;
+  }
+}

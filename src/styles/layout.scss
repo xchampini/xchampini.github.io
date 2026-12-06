@@ -1,0 +1,21 @@
+$horizontal-margin-offset: 30px;
+
+.app-wrapper {
+  margin: 50px $horizontal-margin-offset;
+  display: flex;
+  justify-content: center;
+}
+
+.go-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  position: absolute;
+  top: 10px;
+  left: $horizontal-margin-offset;
+}
+
+.page-content {
+  max-width: 1000px;
+  view-transition-name: page-content;
+}
